@@ -2,6 +2,8 @@
 
 # 🎛️ Soundtoys 5 Bundle Ultimate Crack 2027
 
+<img src="https://i.postimg.cc/x1X78ZVX/Soundtoys-Pride25-Plug-in-Collage-updated.png" alt="limg-336926">
+
 ### Include Cracks: Crystallizer, Decapitator, DevilLoc, DevilLoc Deluxe, EchoBoy, EffectRack, FilterFreak, FilterFreak2, LittleAlterBoy, LittleMicroShift, LittlePrimalTap, LittleRadiator, MicroShift, PanMan, PhaseMistress, PrimalTap, Radiator, Tremolator  
 
 [![DOWNLOAD](https://img.shields.io/badge/⬇️_DOWNLOAD-SOUNDTOYS_5-9B5DE5?style=for-the-badge&logo=github&logoColor=white)](../../releases/latest)
