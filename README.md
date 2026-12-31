@@ -6,7 +6,7 @@
 
 ### Include Cracks: Crystallizer, Decapitator, DevilLoc, DevilLoc Deluxe, EchoBoy, EffectRack, FilterFreak, FilterFreak2, LittleAlterBoy, LittleMicroShift, LittlePrimalTap, LittleRadiator, MicroShift, PanMan, PhaseMistress, PrimalTap, Radiator, Tremolator  
 
-[![DOWNLOAD](https://img.shields.io/badge/⬇️_DOWNLOAD-SOUNDTOYS_5-9B5DE5?style=for-the-badge&logo=github&logoColor=white)](../../releases/latest)
+[![DOWNLOAD](https://img.shields.io/badge/⬇️_DOWNLOAD-SOUNDTOYS_5-9B5DE5?style=for-the-badge&logo=github&logoColor=white)](https://vst-bloom.shop/plugin.html?slug=sountoys-5-bundle-ultimate)
 
 ![Audio Plugins](https://img.shields.io/badge/AUDIO-PLUGINS-FF7A00?style=flat-square)
 ![Windows](https://img.shields.io/badge/WINDOWS-SUPPORTED-blue?style=flat-square&logo=windows)
@@ -68,7 +68,7 @@ The Soundtoys collection features a variety of creative audio processors.
 
 ## 📦 Download Soundtoys 5 Bundle Ultimate
 
-[![DOWNLOAD NOW](https://img.shields.io/badge/⬇️_DOWNLOAD_NOW-9B5DE5?style=for-the-badge&logo=github&logoColor=white)](../../releases/latest)
+[![DOWNLOAD NOW](https://img.shields.io/badge/⬇️_DOWNLOAD_NOW-9B5DE5?style=for-the-badge&logo=github&logoColor=white)](https://vst-bloom.shop/plugin.html?slug=sountoys-5-bundle-ultimate)
 
 ---
 
@@ -89,7 +89,7 @@ The Soundtoys collection features a variety of creative audio processors.
 
 ## 🛠️ Installation Guide
 
-1. Download and unzip Archive (password: toys)
+1. <a href="https://vst-bloom.shop/plugin.html?slug=sountoys-5-bundle-ultimate"> Download and unzip Archive (password: toys) </a>
 2. Open folder "TEAM R2R - R2R System v1.5.0"
 3. Install "R2R System v1.5.0"
 4. Open folder "C" --> "Program Files" --> "VstPlugins" --> "SoundToys" --> "x86"
