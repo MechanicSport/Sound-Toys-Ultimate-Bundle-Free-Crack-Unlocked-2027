@@ -20,7 +20,7 @@
 
 Soundtoys 5 Bundle Ultimate is a creative collection of audio effects designed to bring character, depth, warmth, and personality to your sound.
 
-From vintage-inspired saturation and analog-style delays to powerful modulation, filtering, and pitch effects, this collection offers a versatile toolkit for music producers, sound designers, and mixing engineers.
+From vintage-inspired saturation and analog-style delays to powerful modulation, filtering, and pitch effects, this collection offers a versatile toolkit for music producers, sound designers, and mixing engineers
 
 Whether you're working on vocals, drums, guitars, synthesizers, or complete mixes, Soundtoys provides creative possibilities for shaping your sound.
 
